@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Ricardo Oliveira Gomes": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
